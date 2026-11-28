@@ -33,6 +33,7 @@ Copy the skill folders into your Claude Code skills directory:
 
 ```bash
 git clone https://github.com/MakitJenamin/grill-me-for-CC.git
+mkdir -p ~/.claude/skills
 cp -r grill-me-for-CC/skills/* ~/.claude/skills/
 ```
 
